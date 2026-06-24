@@ -1,1 +1,1 @@
-this is to make people understand this is a testing phase for this actually 
+always trying to simplify goals for better insight
